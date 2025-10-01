@@ -31,7 +31,7 @@ Then, when they turned around, the world's color turned upside down-- the path c
 
 # **Design Details**
 
-**Current Target Platform:**PC
+**Current Target Platform**: PC
 
 **Game Engine**: Unity
 
